@@ -924,7 +924,7 @@
       "Mod": "Core",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -940,7 +940,7 @@
       "Mod": "Core",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -5756,7 +5756,7 @@
       "Mod": "Core",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -5772,7 +5772,7 @@
       "Mod": "Core",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -5788,7 +5788,7 @@
       "Mod": "Core",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -5948,7 +5948,7 @@
       "Mod": "Core",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -51724,7 +51724,7 @@
       "Mod": "Nivarian Race",
       "BasePrice": 86,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -51740,7 +51740,7 @@
       "Mod": "Nivarian Race",
       "BasePrice": 86,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -52124,7 +52124,7 @@
       "Mod": "Nivarian Race",
       "BasePrice": 1400,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -52140,7 +52140,7 @@
       "Mod": "Nivarian Race",
       "BasePrice": 86,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -52172,7 +52172,7 @@
       "Mod": "Nivarian Race",
       "BasePrice": 65,
       "Category": "Weapon",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -53595,7 +53595,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 120,
-      "Category": "Yuran Manufactured",
+      "Category": "Изделия Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53659,7 +53659,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 15,
-      "Category": "Yuran Manufactured",
+      "Category": "Изделия Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53707,7 +53707,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 4000,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53723,7 +53723,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 2200,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53739,7 +53739,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 2200,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53755,7 +53755,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 2200,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53771,7 +53771,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 4200,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53787,7 +53787,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 1200,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53803,7 +53803,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 45,
-      "Category": "Yuran Boxes",
+      "Category": "Коробки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53835,7 +53835,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 1,
-      "Category": "Yuran rabbit statue",
+      "Category": "Статуэтки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53851,7 +53851,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 1,
-      "Category": "Yuran rabbit statue",
+      "Category": "Статуэтки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53867,7 +53867,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 1,
-      "Category": "Yuran rabbit statue",
+      "Category": "Статуэтки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53883,7 +53883,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 1,
-      "Category": "Yuran rabbit statue",
+      "Category": "Статуэтки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53899,7 +53899,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 1,
-      "Category": "Yuran rabbit statue",
+      "Category": "Статуэтки Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -53915,7 +53915,7 @@
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 25,
-      "Category": "Yuran Manufactured",
+      "Category": "Изделия Юранов",
       "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
@@ -54222,7 +54222,7 @@
       "Category": "Изделия",
       "Enabled": true,
       "AllowForMaterial": true,
-      "modactive": true
+      "modactive": false
     },
     "SnowCrawlerEnginePart": {
       "DefName": "SnowCrawlerEnginePart",
