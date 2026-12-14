@@ -9,7 +9,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -21,7 +21,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
@@ -33,7 +33,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
@@ -45,7 +45,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
@@ -57,7 +57,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -69,7 +69,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -81,7 +81,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -93,7 +93,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BloodRain": {
     "DefName": "BloodRain",
@@ -104,7 +104,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Windy": {
@@ -116,7 +116,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "ToxRain": {
@@ -128,7 +128,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Sandstorm": {
@@ -140,7 +140,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "BlindFog": {
@@ -152,7 +152,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Overcast": {
@@ -164,7 +164,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Blizzard": {
@@ -176,7 +176,7 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "TorrentialRain": {
@@ -188,7 +188,79 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
+  },
+  "VCE_FestiveSnow": {
+    "DefName": "VCE_FestiveSnow",
+    "Label": "festive snow",
+    "Description": "Festive snow lifts the spirits of everyone around. Like regular snow, it reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "BaseCost": 200,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Christmas Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_Whiteout": {
+    "DefName": "VEE_Whiteout",
+    "Label": "белая мгла",
+    "Description": "Сильный ледяной снегопад, резко снижающий точность стрелкового оружия, тушащий огонь и замедляющий людей.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_Swelter": {
+    "DefName": "VEE_Swelter",
+    "Label": "зной",
+    "Description": "Неестественный, гнетущий жар.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_Inferno": {
+    "DefName": "VEE_Inferno",
+    "Label": "адское пекло",
+    "Description": "Катастрофический, неестественный, гнетущий жар.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_PsychicRain": {
+    "DefName": "VEE_PsychicRain",
+    "Label": "психический дождь",
+    "Description": "Казалось бы, сверхъестественный дождь, изменяющий сам состав времени. Любой человек или существо, не находящееся под крышей, будет стареть значительно быстрее.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
+  },
+  "VEE_LongNight": {
+    "DefName": "VEE_LongNight",
+    "Label": "длинная ночь",
+    "Description": "Катастрофическое небесное затмение, окутывающее мир бесконечными морозными сумерками и вынуждающее приспосабливаться к искусственному свету и повышенной психочувствительности, пока в темноте выходят ночные хищники и подземные твари.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": true,
+    "Version": 2
   }
 }

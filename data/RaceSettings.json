@@ -14,33 +14,115 @@
       "AllowFemale": true,
       "AllowOther": false
     },
-    "XenotypePrices": {
-      "Baseliner": 1750.0,
-      "Dirtmole": 1750.0,
-      "Genie": 1750.0,
-      "Hussar": 2187.5,
-      "Sanguophage": 5687.5,
-      "Neanderthal": 1750.0,
-      "Pigskin": 1750.0,
-      "Impid": 2625.0,
-      "Waster": 2187.5,
-      "Yttakin": 1750.0,
-      "Highmate": 1750.0,
-      "Starjack": 1750.0
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
+  },
+  "Nivarian_MechUnit": {
+    "DisplayName": "Nira mech unit",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 2000,
+    "MinAge": 16,
+    "MaxAge": 65,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": false,
+      "AllowFemale": false,
+      "AllowOther": true
     },
-    "EnabledXenotypes": {
-      "Baseliner": true,
-      "Dirtmole": true,
-      "Genie": true,
-      "Hussar": true,
-      "Sanguophage": true,
-      "Neanderthal": true,
-      "Pigskin": true,
-      "Impid": true,
-      "Waster": true,
-      "Yttakin": true,
-      "Highmate": true,
-      "Starjack": true
-    }
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
+  },
+  "Nivarian_DamageDummyRace": {
+    "DisplayName": "damage dummy",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 1500,
+    "MinAge": 16,
+    "MaxAge": 65,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": true,
+      "AllowFemale": true,
+      "AllowOther": false
+    },
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
+  },
+  "NivarianRace_Pawn": {
+    "DisplayName": "Нивариан",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 1750,
+    "MinAge": 16,
+    "MaxAge": 65,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": true,
+      "AllowFemale": true,
+      "AllowOther": false
+    },
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
+  },
+  "Yuran_Race": {
+    "DisplayName": "Юран",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 1200,
+    "MinAge": 16,
+    "MaxAge": 65,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": false,
+      "AllowFemale": true,
+      "AllowOther": false
+    },
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
+  },
+  "Yuran_Race_Miko": {
+    "DisplayName": "Юран Мико",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 2800,
+    "MinAge": 16,
+    "MaxAge": 65,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": false,
+      "AllowFemale": true,
+      "AllowOther": false
+    },
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
+  },
+  "Yuran_Race_Miko_BlackSnake": {
+    "DisplayName": "Yuran BlackSnake",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 2800,
+    "MinAge": 16,
+    "MaxAge": 65,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": false,
+      "AllowFemale": true,
+      "AllowOther": false
+    },
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
   }
 }

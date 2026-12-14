@@ -79,7 +79,7 @@
     "DefName": "Cannibal",
     "Name": "Каннибализм",
     "Degree": 0,
-    "Description": "Несмотря на то, что {PAWN_possessive} учили, что есть человеческое мясо неправильно и ужасно, {PAWN_nameDef} однажды его пробует... и {PAWN_objective} нравится.",
+    "Description": "Несмотря на то что {PAWN_possessive} учили, что есть человеческое мясо неправильно и ужасно, {PAWN_nameDef} однажды его пробует... и {PAWN_objective} нравится.",
     "Stats": [],
     "Conflicts": [],
     "CanAdd": true,
@@ -1317,7 +1317,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Recluse_0": {
@@ -1336,7 +1336,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PerfectMemory_0": {
@@ -1355,7 +1355,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Occultist_0": {
@@ -1377,7 +1377,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Joyous_0": {
@@ -1396,7 +1396,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "BodyMastery_0": {
@@ -1415,7 +1415,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Disturbing_0": {
@@ -1434,7 +1434,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VoidFascination_0": {
@@ -1453,20 +1453,20 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Anomaly",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "HAR_Xenophobia_1": {
     "DefName": "HAR_Xenophobia",
-    "Name": "Ксенофоб",
+    "Name": "Xenophobe",
     "Degree": 1,
-    "Description": "[PAWN_name] ненавидят и не доверяют ксеносам. Они считают их не более чем животными.",
+    "Description": "[PAWN_name] hates and distrusts xenos. They see them as little more than animals.",
     "Stats": [],
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
@@ -1477,15 +1477,15 @@
   },
   "HAR_Xenophobia_-1": {
     "DefName": "HAR_Xenophobia",
-    "Name": "Ксенофил",
+    "Name": "Xenophile",
     "Degree": -1,
-    "Description": "[PAWN_name] считает инопланетян экзотическими и интересными. Они хотели бы узнать их поближе и не прочь завязать с ними отношения.",
+    "Description": "[PAWN_name] thinks aliens are exotic and interesting. They would love to get to know them more and wouldn't mind forming relationships with them.",
     "Stats": [],
     "Conflicts": [],
     "CanAdd": true,
     "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
+    "AddPrice": 195,
+    "RemovePrice": 325,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
@@ -1510,7 +1510,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_1": {
@@ -1529,7 +1529,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_-1": {
@@ -1548,7 +1548,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Hygienic_-2": {
@@ -1567,7 +1567,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DankPyon_Fighter_0": {
@@ -1595,7 +1595,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Medieval Overhaul",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DankPyon_Veteran_0": {
@@ -1625,6 +1625,47 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Medieval Overhaul",
+    "modactive": false,
+    "Version": 1
+  },
+  "Nira_MechUnitTrait_ProtocolCore_0": {
+    "DefName": "Nira_MechUnitTrait_ProtocolCore",
+    "Name": "Nira Protocol",
+    "Degree": 0,
+    "Description": "I am Nira! Let me go down and see how these little ones are doing.",
+    "Stats": [
+      "-0.08 Порог нервного срыва",
+      "-0.5 Психочувствительность"
+    ],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 82,
+    "RemovePrice": 686,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Nivarian Race",
+    "modactive": true,
+    "Version": 1
+  },
+  "YR_BeautifulVoice_0": {
+    "DefName": "YR_BeautifulVoice",
+    "Name": "Beautiful Voice",
+    "Degree": 0,
+    "Description": "{PAWN_nameDef}'s voice has a particularly Beautiful. This predisposes others to like {PAWN_objective}.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Yuran race",
     "modactive": true,
     "Version": 1
   }
